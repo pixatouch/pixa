@@ -80,6 +80,16 @@ Tu choisis ce que tu veux, tu lances, et tu suis tout en direct.
 - Une connexion Internet
 - Une clé : **demande-la sur le [Discord](https://discord.gg/dVZ8nfsU8z)**
 
+## Ta sécurité d'abord
+
+Ce que Pixa ne te demandera jamais, et ce que tu peux vérifier toi-même :
+
+- **C'est gratuit.** Rien à payer pendant la bêta. Personne ne te demandera jamais d'argent, de carte ni de code.
+- **On ne te demande jamais ton compte.** Ni mot de passe, ni e-mail, ni code d'authentification : Pixa regarde l'écran et touche, il n'en a pas besoin. Si quelqu'un te les demande au nom de Pixa, c'est un faux.
+- **Pas de .exe.** Le zip contient un script lancé par AppsMobs : ouvre `main.py` avec le Bloc-notes et regarde.
+- **Tu arrêtes quand tu veux.** Supprime le dossier `Pixa` : il n'en reste rien.
+- **Des joueurs l'utilisent.** Leurs avis et chaque correction de la semaine sont sur le [Discord](https://discord.gg/dVZ8nfsU8z).
+
 ## Questions
 
 **Est-ce que ça modifie quelque chose ?**
