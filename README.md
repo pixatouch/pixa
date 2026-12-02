@@ -19,6 +19,11 @@
 </p>
 
 <p align="center">
+  <a href="videos/pixa_intelligence.mp4"><img src="images/video_intelligence.jpg" alt="Vidéo : Pixa, l'intelligence qui joue pour toi (1 min)"></a>
+  <br><sub>Vidéo : il voit, il réfléchit, il joue (1 min)</sub>
+</p>
+
+<p align="center">
   <img src="images/accueil.jpg" alt="Pixa : suivi en direct de chaque appareil">
 </p>
 
@@ -57,7 +62,15 @@ Tu choisis ce que tu veux, tu lances, et tu suis tout en direct.
 3. **Fais autre chose.** Choisis ton mode et tes objectifs, puis démarre. Tu suis tout dans la fenêtre Pixa.
 
 <p align="center">
-  <img src="images/etapes.jpg" alt="Trois étapes, zéro prise de tête">
+  <a href="videos/pixa_tuto.mp4"><img src="images/video_tuto.jpg" alt="Vidéo : le tuto complet, lance Pixa en 7 étapes (2 min 30)"></a>
+  <br><sub>Vidéo : le tuto complet, de l'installation au premier lancement (2 min 30)</sub>
+</p>
+
+## Tout ce que Pixa sait faire
+
+<p align="center">
+  <a href="videos/pixa_presentation.mp4"><img src="images/video_presentation.jpg" alt="Vidéo : la présentation complète de Pixa (1 min 40)"></a>
+  <br><sub>Vidéo : groupes, combats, récolte, forgemagie, plusieurs appareils (1 min 40)</sub>
 </p>
 
 ## Ce qu'il te faut
