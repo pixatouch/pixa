@@ -88,7 +88,7 @@ Ce que Pixa ne te demandera jamais, et ce que tu peux vérifier toi-même :
 - **On ne te demande jamais ton compte.** Ni mot de passe, ni e-mail, ni code d'authentification : Pixa regarde l'écran et touche, il n'en a pas besoin. Si quelqu'un te les demande au nom de Pixa, c'est un faux.
 - **Pas de .exe.** Le zip contient un script lancé par AppsMobs : ouvre `main.py` avec le Bloc-notes et regarde.
 - **Analysé par les antivirus.** Le résultat est public : [voir l'analyse VirusTotal de Pixa.zip](https://www.virustotal.com/gui/file/c2a1089c0c01d7aa85282326d37c86fb076fe6326d7eb535dd27b7c698dbe713).
-- **Tu arrêtes quand tu veux.** Supprime le dossier `Pixa` : il n'en reste rien.
+- **Tu arrêtes quand tu veux.** Supprime le dossier `Pixa`, puis le dossier où Pixa garde ses mises à jour : tape `%LOCALAPPDATA%\Revolution` dans la barre de l'Explorateur et supprime-le. Il n'en reste rien.
 - **Des joueurs l'utilisent.** Leurs avis et chaque correction de la semaine sont sur le [Discord](https://discord.gg/dVZ8nfsU8z).
 
 ## Questions
